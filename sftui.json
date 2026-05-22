@@ -1,0 +1,22 @@
+{
+    "version": "0.1.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/0xguy07/sf-tui/releases/download/v0.1.0/sftui_0.1.0_Windows_x86_64.zip",
+            "bin": [
+                "sftui.exe"
+            ],
+            "hash": "8461b5b7ff893eb29fa657d28d798015b87cf32565ccbbd5665fa12df763284e"
+        },
+        "arm64": {
+            "url": "https://github.com/0xguy07/sf-tui/releases/download/v0.1.0/sftui_0.1.0_Windows_arm64.zip",
+            "bin": [
+                "sftui.exe"
+            ],
+            "hash": "63095f77f3d8950d24f06932424cb3ce65102e48ad4f203ae9ad4c4e00278924"
+        }
+    },
+    "homepage": "https://github.com/0xguy07/sf-tui",
+    "license": "MIT",
+    "description": "Terminal UI for the Salesforce platform — SOQL, objects, logs, Apex, deploys."
+}
